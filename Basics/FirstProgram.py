@@ -32,10 +32,92 @@ text2 = "sarkar"
 print(len(text2)) #14 string length o/p: 6  (s a r k a r)
 
 num1 = 8*3
-print(num1) #13
+print(num1) #15
+
+#List in Python : 
+
+numList = [45, 87, 21, 24, 99]
+
+print(numList[0]) #16 print the 0'th index, o/p : 45
+print(numList[4]) #16 print the 4'th index, o/p : 99
+# error exmpl : print(numList[5]) #16 IndexError
+print(numList[-1]) #16 print the 4'th index, o/p : 99
+
+#slicing :
+
+print(numList[2:4]) #17 will print 2nd to (4-1)th index, o/p: [21, 24]
+
+print(numList[2:5]) #18 will print 2nd to 4th index, o/p: [21, 24, 99]
+print(numList[2: ]) #19 it will also print 2nd to 4th index, o/p: [21, 24, 99]
+
+#you can have mix datatypes values within a List :
+mix = [24,'dev','debarup' , 24.6]  # this is valid 
+
+# List of lists : 
+mixLists = [numList, mix ]   
+print(mixLists) #20. o/p: [[45, 87, 21, 24, 99], [24, 'dev', 'debarup', 24.6]]
+
+print(mixLists[0]) #21 will print 0'th index - numlist, o/p:  [45, 87, 21, 24, 99] 
+
+#len(mixLists) -> 2 
+print(mixLists[0][1])  #22 will print 1st index of first element of mixLists, o/p : 87
+print(mixLists[1][2])  #23 o/p :  debarup
+
+# combine or concatenation : 
+combine = numList + mix 
+print(combine)  #24 o/p : [45, 87, 21, 24, 99, 24, 'dev', 'debarup', 24.6]
+
+#methods : 
+
+# 1. append() : add at the end -
+mix.append(33) # it will add 33 at the end of the list element of mix
+print(mix)  #25 o/p : [24,'dev','debarup' , 24.6, 33]
+
+# 2. count(X) : give counts of X inside the List
+newListCount = [2, 3, 2, 24, 6, 6, 2, 0]
+print(newListCount.count(2)) #26 give the count of 2, o/p: 3 (2 is 3 times present)
+print(newListCount.count(5)) #27 give 0, as no 5 found
+
+# 3. insert(index, add value) : insert/add a val in some particular index
+newListCount.insert(1,55) # at index 1 add 55
+print(newListCount) #28  o/p : [2, 55, 3, 2, 24, 6, 6, 2, 0]
+
+#4. remove() : remove a val from list 
+newListCount.remove(55) #  55 will be removed
+print(newListCount) #29  o/p : [2, 3, 2, 24, 6, 6, 2, 0]
+
+# NOTE : if there is multiple occurances of same value, then remove() will remove the first occurance only
+
+newListCount.remove(2) #  first occurrence of 2 will be removed
+print(newListCount)  #30  o/p : [3, 2, 24, 6, 6, 2, 0] (55 deleted earlier)
+
+# 5. pop() : Remove using index value 
+
+newListCount.pop(2) # element of 2nd index will be removed
+print(newListCount) #31  o/p : [3, 2, 6, 6, 2, 0]
+
+# 6. del keyword : delete from indexA to indexB 
+del newListCount[1:5]  # it will delete from index 1 to 4 (5-1)
+print(newListCount)   #32. o/p : [3, 0]
+
+# 7. extend() : insert / add multiple values 
+
+newListCount.extend([44, 55, 2, 6, 0, 12])
+print(newListCount) #33. o/p : [3, 0, 44, 55, 2, 6, 0, 12]
+
+# Replacing values :
+newListCount[2:5] = [99, 100]
+print(newListCount) #34 will replace the value at index 2 to 4  o/p : [3, 0, 99, 100, 6, 0, 12]
+
+#time : 1:21:22
 
 
 
+
+
+
+
+###########=========############
 
 #1. output : Hello World
 #2. 3 is same as:  3.0
@@ -52,4 +134,10 @@ print(num1) #13
 #13. arup
 #13. arup
 #13. arup
-#13. 24
+#14. 6
+#15. 24
+#16. 45
+#16. 99
+#17. [21, 24]
+#18 [21, 24, 99]
+#19. [21, 24, 99]
