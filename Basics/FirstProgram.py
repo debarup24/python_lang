@@ -79,6 +79,7 @@ print(newListCount.count(2)) #26 give the count of 2, o/p: 3 (2 is 3 times prese
 print(newListCount.count(5)) #27 give 0, as no 5 found
 
 # 3. insert(index, add value) : insert/add a val in some particular index
+#this operation you can't do in string, in python strings are immutable
 newListCount.insert(1,55) # at index 1 add 55
 print(newListCount) #28  o/p : [2, 55, 3, 2, 24, 6, 6, 2, 0]
 
@@ -107,9 +108,68 @@ print(newListCount) #33. o/p : [3, 0, 44, 55, 2, 6, 0, 12]
 
 # Replacing values :
 newListCount[2:5] = [99, 100]
-print(newListCount) #34 will replace the value at index 2 to 4  o/p : [3, 0, 99, 100, 6, 0, 12]
+print(newListCount) #34 will replace the value at index 2 to 4 with the given value  o/p : [3, 0, 99, 100, 6, 0, 12]
 
-#time : 1:21:22
+#inbuild function - 
+# list.sort() 
+# list.reverse()
+print(min(newListCount) ) #35. will give the minimum number present in the list o/p : 0
+
+print(max(newListCount))  #36. will give max num o/p: 100
+
+print(sum(newListCount))  #37. will give sum of all numbers present in list o/p : 220
+#print(sum(combine))  #TypeError: unsupported operand type(s) for +: 'int' and 'str'
+
+nameList = ['Dev', 'Archi' , 'Xerox' , 'Zebra' , 'Suvam', 'zion']
+print(min(nameList)) # 38. return Archi as A comes first
+print(max(nameList)) #39.  return zion
+
+#sum(nameList) # type error
+
+
+##################
+#     tuple      #
+##################
+
+# Tuple is immutable, but list is Mutable
+
+tup0 = (2, 5 , 6 , 3 , 14)
+tup1 = 2, 5 , 6 , 3 , 14  #This is also valid
+tup2 = (2, 3.5, "dev", False, 10.0)  #This is also valid 
+
+print(type(tup0))  # 40 o/p : <class 'tuple'>
+
+tu = (1)
+print(type(tu)) # it will give <class 'int'> ! then how to declare single tuple
+
+# single tuple 
+SingleTup = (1,)
+print(type(SingleTup)) #41 o/p : <class 'tuple'>
+
+# similarly to List - max, min, sum, len function also work with tuple
+
+tup = (3, 5 , 6 , 8 , 14)
+
+print(tup.count(3)) #42 give occurance of 3 o/p : 1
+
+# i have : tup2 = (2, 3.5, "dev", False, 10.0)
+num, num1, name, bool, nm = tup2 
+print(num) # o/p : 2
+print(num1) # o/p : 3.5
+print(name)  # o/p : dev
+print(bool)  # o/p : False
+print(nm)  # o/p : 10.0
+
+# presence check : 
+
+print(3 in tup2)  # o/p will be False as 3 is ot in tup2
+print(3.5 in tup2)  # o/p : True
+print('Dev' in tup2) # False  - D is capital here 
+ 
+# 1:32:00
+
+
+
 
 
 
