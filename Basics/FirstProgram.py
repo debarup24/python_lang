@@ -162,13 +162,68 @@ print(nm)  # o/p : 10.0
 
 # presence check : 
 
-print(3 in tup2)  # o/p will be False as 3 is ot in tup2
+print(3 in tup2)  # o/p will be False as 3 is not in tup2
 print(3.5 in tup2)  # o/p : True
 print('Dev' in tup2) # False  - D is capital here 
  
-# 1:32:00
 
 
+
+##################
+#      SET       #
+##################
+
+# Set - it is collections of Unordered unique elements
+
+set1 = {23, 56, 78, 21, 56, 23}
+print(set1) # o/p : {56, 21, 78, 23} - unique , order changed as saved on based on the hash value
+print(len(set1)) # o/p : 4  as set1 is : {56, 21, 78, 23}
+
+#empty set :  
+#set2 = {} # WRONG : {} This is dictionary 
+set2 = set() 
+print(type(set2))  # o/p : <class 'set'>
+
+# in set we can perform union, intersection as well
+
+
+
+##################
+#   Dictionary   #
+##################
+
+dictData = {0:34, 1:35, 2:67, 3:8}
+print(dictData[2])  # o/p : 67
+
+dictData1 = {1:34, 2:35, 4:67, 5:8}
+print(dictData1[2]) # o/p : 35
+
+dictDataA = {"Dev":"Love", 2:37, "debarup":99, "Archi":21, "Archi":99}
+print(dictDataA['Dev']) # o/p : Love
+print(dictDataA['Archi']) # o/p : 99  - last value
+print(dictDataA['debarup']) # o/p : 99 
+
+print(dictDataA) # {'Dev': 'Love', 2: 37, 'debarup': 99, 'Archi': 99}
+# so, we can say the keys are set (unique) and values are List
+
+# similarly get data with diff syntax  =>  .get()
+
+print(dictDataA.get('Dev'))  # o/p : Love
+print(dictDataA.get(3)) # It will give None, o/p: None
+print(dictDataA.get(1, 'Not Found')) # specify the value "Not Found"
+
+# CREATING DICTIONARY - 
+
+#1. Define Keys : 
+keys = {"dev" , "Archi", 21, 24}
+#2. Define pairs :
+pair = {24, 21, 99, 10}
+
+newDict = dict(zip(keys, pair))
+
+print(newDict) 
+
+# 1:47:03
 
 
 
