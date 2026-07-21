@@ -223,11 +223,22 @@ newDict = dict(zip(keys, pair))
 
 print(newDict) 
 
-# 1:47:03
 
 
+##################
+#     Range      #
+##################
 
+r = range(0, 10)
+print(type(r)) # o/p : <class 'range'>
+print(list[range(2,10)]) #o/p : list[range(2, 10)]
+print(set(r)) # o/p : {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}
 
+print(set(range(2,10))) # o/p : {2, 3, 4, 5, 6, 7, 8, 9}
+
+print(set(range(2,11, 2))) #  2 to (11-1), with each diff 2 => means even number from 2 to 10 , o/p : {2, 4, 6, 8, 10}
+
+print(set(range(3,12, 3))) # o/p : {3,6,9}
 
 
 
